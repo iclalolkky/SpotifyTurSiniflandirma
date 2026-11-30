@@ -1,0 +1,91 @@
+{
+  "train_test": {
+    "label": "Eğitim = Test",
+    "hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "topology": "13-128-64-6",
+    "learning_rate_init": 0.001,
+    "alpha": 0.0001,
+    "acc_mean": 99.54,
+    "acc_std": 0.0,
+    "macro_precision": 99.58,
+    "macro_recall": 99.51,
+    "macro_f1": 99.54,
+    "fold_accs": [
+      99.54
+    ]
+  },
+  "cv5": {
+    "label": "5-fold CV",
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "topology": "13-64-32-6",
+    "learning_rate_init": 0.001,
+    "alpha": 0.5,
+    "acc_mean": 71.73,
+    "acc_std": 0.59,
+    "macro_precision": 70.49,
+    "macro_recall": 69.5,
+    "macro_f1": 69.67,
+    "fold_accs": [
+      71.35,
+      71.24,
+      72.78,
+      71.32,
+      71.98
+    ]
+  },
+  "cv10": {
+    "label": "10-fold CV",
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "topology": "13-64-32-6",
+    "learning_rate_init": 0.001,
+    "alpha": 0.5,
+    "acc_mean": 71.84,
+    "acc_std": 2.18,
+    "macro_precision": 70.16,
+    "macro_recall": 69.92,
+    "macro_f1": 69.88,
+    "fold_accs": [
+      72.37,
+      69.96,
+      69.3,
+      74.73,
+      75.38,
+      69.23,
+      71.21,
+      69.67,
+      73.41,
+      73.19
+    ]
+  },
+  "split80_20": {
+    "label": "%80-%20 (5 tekrar)",
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "topology": "13-64-32-6",
+    "learning_rate_init": 0.001,
+    "alpha": 1.0,
+    "acc_mean": 72.84,
+    "acc_std": 0.44,
+    "macro_precision": 71.36,
+    "macro_recall": 70.63,
+    "macro_f1": 70.63,
+    "fold_accs": [
+      72.45,
+      73.0,
+      72.23,
+      73.11,
+      73.44
+    ]
+  }
+}
